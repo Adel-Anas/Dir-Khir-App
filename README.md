@@ -1,75 +1,116 @@
-# Next.js 16 Starter Template
+# 🏛️ Dir-Khir — Community Mutual Aid Platform (Vibe Coding Project)
 
-A powerful starter template for Next.js 16 projects, featuring:
+**Dir-Khir** is a modern web application prototype designed to coordinate local community aid initiatives (neighborhood cleanups, educational support, urgent donations, etc.).  
+The project was built as a **Vibe Coding** experiment, demonstrating how a complete full-stack application can be delivered by **orchestrating AI tools** rather than writing every line of code manually.
 
-- **Better Auth**: Seamless and secure authentication.
-- **Drizzle ORM**: Elegant and type-safe database management.
-- **Supabase**: Robust backend services for your application.
+This repository showcases both a **working product** and a **new development workflow** powered by AI.
 
-## Features
+---
 
-- Pre-configured authentication with Better Auth.
-- Integrated Drizzle ORM for easy database interactions.
-- Ready-to-use Supabase setup.
-- Scalable and modern tech stack.
+## 🎯 Project Goals
 
-## Getting Started
+- Build a functional full-stack prototype using modern web technologies
+- Learn and apply **Vibe Coding** in a real-world scenario
+- Use AI to:
+  - understand and navigate an existing codebase
+  - generate UI and backend logic
+  - connect authentication, database, and application logic
+- Deliver a prototype suitable for **live demonstration to investors**
 
-Follow these steps to set up the project:
+---
 
-### 1\. Clone the Repository
+## 🧠 Vibe Coding Approach
 
-```
-git clone https://github.com/JabirDev/nextjs-better-auth.git
-cd nextjs-better-auth
-```
+This project was developed using an AI-assisted workflow instead of traditional manual coding.
 
-### 2\. Install Dependencies
+The developer’s role focused on:
+- defining constraints and architecture
+- writing high-quality prompts
+- validating AI-generated code and decisions
+- resolving issues step by step
 
-Make sure you have Node.js installed, then run:
+### AI Tools & Responsibilities
 
-```
-bun install
-```
+- **Claude Opus**  
+  → Code generation (pages, logic, integrations)
 
-### 3\. Configure Environment Variables
+- **Claude Sonnet**  
+  → Codebase analysis and architectural understanding
 
-Copy the env.example file to create your .env file:
+- **Gemini 3 Pro**  
+  → High-level architecture comprehension and project summarization
 
-```
-cp env.example .env
-```
+- **ChatGPT-5**  
+  → Prompt engineering, workflow planning, and technical guidance
 
-Edit the `.env` file with your project's specific configurations:
+- **v0**  
+  → UI generation (Home page, Profile page)
 
-- Add your Supabase keys and URLs.
-- Configure any required authentication secrets.
+- **Antigravity**  
+  → Project exploration, architecture analysis, and AI-assisted reasoning
 
-### 4\. Setup Drizzle ORM
+This multi-agent approach mirrors how modern teams can leverage specialized AI models collaboratively.
 
-Generate your Drizzle schema and push into your database:
+---
 
-```
-bun db:push
-```
+## 🧱 Tech Stack
 
-### 5\. Start the Development Server
+### Frontend
+- **Next.js 16** (App Router)
+- **React**
+- **Tailwind CSS**
+- Server Components & Client Components
 
-Run the development server:
+### Backend
+- **Better Auth** — secure and modern authentication
+- **Drizzle ORM** — type-safe database queries
+- **PostgreSQL**
+- **Supabase** — database and backend services
 
-```
-bun dev
-```
+### Tooling
+- **Bun** — JavaScript runtime and package manager
 
-Your application will be available at [http://localhost:3000](http://localhost:3000).
+---
 
-## Contributing
+## 🗂️ Project Architecture
 
-Contributions are welcome! Feel free to:
+The project is based on a **Next.js 16 starter boilerplate** that includes:
 
-- Open issues for bugs or feature requests.
-- Submit pull requests to improve the project.
+- Preconfigured authentication (Better Auth)
+- Drizzle ORM setup
+- PostgreSQL connection via Supabase
+- Server Actions for backend logic
 
-### License
+Architecture principles:
+- Clear separation of concerns
+- App Router-based routing
+- Scalable and maintainable folder structure
+- AI-friendly codebase for fast iteration
 
-This project is licensed under the MIT License.
+---
+
+## 🔐 Authentication Flow
+
+- User authentication handled by **Better Auth**
+- Users are persisted in the PostgreSQL database
+- Profile page is linked to the authenticated session
+- Protected routes require an active session
+
+This setup validates that authentication, sessions, and database persistence are correctly connected.
+
+---
+
+## 🧪 Implemented Features
+
+- Home page
+- User profile page
+- Authentication (login/session handling)
+- PostgreSQL database connection
+- User persistence via Drizzle ORM
+- Foundation ready for:
+  - posting community needs
+  - volunteering participation
+  - user dashboards and activity tracking
+
+git clone <repository-url>
+cd dir-khir
